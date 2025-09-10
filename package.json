@@ -1,0 +1,16 @@
+{
+  "name": "@the-frozen-leaf/css",
+  "version": "0.1.0",
+  "main": "styles.css",
+  "files": [
+    "styles.css"
+  ],
+  "type": "module",
+  "description": "CSS styles for the frozen leaf workspace.",
+  "keywords": [
+    "css",
+    "styles"
+  ],
+  "author": "Luke Ruokaismäki",
+  "license": "MIT"
+}
